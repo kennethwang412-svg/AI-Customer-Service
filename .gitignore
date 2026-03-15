@@ -7,6 +7,10 @@ frontend/dist/
 backend/__pycache__/
 backend/**/*.pyc
 backend/app.db
+backend/logs/
+
+pycore/**/__pycache__/
+pycore/**/*.pyc
 
 .venv/
 venv/
