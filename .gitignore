@@ -9,8 +9,9 @@ backend/**/*.pyc
 backend/app.db
 backend/logs/
 
-pycore/**/__pycache__/
-pycore/**/*.pyc
+pycore/
+.cursor/
+.output/
 
 .venv/
 venv/
